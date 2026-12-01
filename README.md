@@ -39,7 +39,7 @@
 
 [Переглянути дашборд у Data Studio](https://datastudio.google.com/reporting/7b980fe6-ba13-4b0b-b9b3-90c12bef19a9)  
 
-![link text]()
+![Dashboard](images/email_metrics_dashboard.jpg)
 
 #### **Основні результати аналізу:**
 
